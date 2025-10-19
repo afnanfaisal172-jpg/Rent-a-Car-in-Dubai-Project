@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar Example</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- 🔵 Top Bar -->
+  <div class="top-bar">
+    <div class="left">
+      <div class="dropdown">
+        <button class="dropbtn">🇦🇪 UAE <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-content">
+          <a href="#">🇸🇦🇸 Saudia</a>
+          <a href="#">🇴🇲 Oman</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="dropdown">
+        <button class="dropbtn">🇺🇸 English <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-content">
+          <a href="#">🇸🇦 Arabic</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <button class="dropbtn"><i class="fa-solid fa-money-bill"></i> AED <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-content">
+          <a href="#">💵 Dollars</a>
+        </div>
+      </div>
+
+      <span>العربية</span>
+    </div>
+  </div>
+
+  <!-- ⚪ Main Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-car"></i> <span>Rent</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#">Rent a Car <i class="fa-solid fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">Purchase Car</a></li>
+          <li><a href="#">Book Driver</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#">Brands <i class="fa-solid fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">Toyota</a></li>
+          <li><a href="#">Civic</a></li>
+          <li><a href="#">Honda</a></li>
+          <li><a href="#">Suzuki</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#">Yacht Rental <i class="fa-solid fa-chevron-down"></i></a>
+        <ul class="dropdown">
+          <li><a href="#">---</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#">Promotion</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+
+    <div class="actions">
+      <a href="#" class="login">Login</a>
+      <a href="#" class="btn">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h4>Rent a car in <span>Dubai</span></h4>
+      <h1>Find your dreams car<br>within a minute</h1>
+      <p>Looking for a car that fits your budget and style? We’ve got you covered! Rent cars at the best prices with flexible terms and quick online booking — your ride is just a click away.</p>
+      <div class="apps">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Apple_App_Store_badge.svg" alt="App Store">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="/car-removebg-preview-removebg-preview.png" alt="Car">
+    </div>
+  </section>
+
+  <div class="search-box">
+    <div class="box">
+      <i class="fas fa-search"></i>
+      <input type="text" placeholder="Pick up location...">
+    </div>
+    <div class="box">
+      <i class="fas fa-calendar"></i>
+      <span>Pick up date<br><b>Wed 16 Oct</b></span>
+    </div>
+    <div class="box">
+      <i class="fas fa-clock"></i>
+      <span>Time<br><b>10:00</b></span>
+    </div>
+    <div class="box">
+      <i class="fas fa-calendar"></i>
+      <span>Drop off date<br><b>Wed 20 Oct</b></span>
+    </div>
+    <div class="box">
+      <i class="fas fa-clock"></i>
+      <span>Time<br><b>10:00</b></span>
+    </div>
+    <button class="search-btn">Search</button>
+  </div>
+
+  <div>
+    <h1 class="pd">Why you should<br class="text-color">Rent a car with us?</h1>
+  </div>
+
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  
+  <section class="stats-section">
+    <div class="stat-box">
+      <h2>450</h2>
+      <p>rental<br>companies</p>
+    </div>
+  
+    <div class="divider"></div>
+  
+    <div class="stat-box">
+      <h2>315</h2>
+      <p>rental<br>cars registered</p>
+    </div>
+  
+    <div class="divider"></div>
+  
+    <div class="stat-box">
+      <h2>35k</h2>
+      <p>satisfied<br>client</p>
+    </div>
+  
+    <div class="divider"></div>
+  
+    <div class="stat-box">
+      <h2>60</h2>
+      <p>seconds<br>average booking time</p>
+    </div>
+  </section>
+
+  <section class="car-section">
+    <h2>Find car rental and driver services near you 
+      <select class="city-select">
+        <option selected disabled>Select City</option>
+        <option>Dubai</option>
+        <option>Al Ain</option>
+        <option>Ajman</option>
+        <option>Sharjah</option>
+      </select>
+    </h2>
+  
+    <div class="car-grid">
+      <div class="car-box">
+        <img src="luxury.png" alt="Luxury Car">
+        <h3>Luxury</h3>
+        <p>256 Cars</p>
+      </div>
+      <div class="car-box">
+        <img src="sports.png" alt="Sports Car">
+        <h3>Sports</h3>
+        <p>560 Cars</p>
+      </div>
+      <div class="car-box">
+        <img src="suv.png" alt="SUV">
+        <h3>Suv</h3>
+        <p>295 Cars</p>
+      </div>
+      <div class="car-box">
+        <img src="monthly.png" alt="Monthly Car">
+        <h3>Monthly</h3>
+        <p>175 Cars</p>
+      </div>
+      <div class="car-box">
+        <img src="highprice.png" alt="High Price Car">
+        <h3>High Price</h3>
+        <p>560 Cars</p>
+      </div>
+      <div class="car-box">
+        <img src="driver.png" alt="Car with Driver">
+        <h3>Car with Driver</h3>
+        <p>768 Cars</p>
+      </div>
+      <div class="car-box">
+        <img src="electric.png" alt="Electric Car">
+        <h3>Electric</h3>
+        <p>560 Cars</p>
+      </div>
+      <div class="car-box">
+        <img src="convertible.png" alt="Convertible Car">
+        <h3>Convertible</h3>
+        <p>265 Cars</p>
+      </div>
+
+      <button class="see-more-btn">
+        See More <span>&#8594;</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Book Your Suitable Car</h2>
+    <p>Trusted car rentals with flexible prices and premium service — book your ride anytime, anywhere.</p>
+
+    <div class="filters">
+        <select>
+            <option>Price</option>
+            <option>below $50</option>
+            <option>below $70</option>
+            <option>below $99</option>
+            <option>$100 and more</option>
+        </select>
+
+        <select>
+            <option>Location</option>
+            <option>Sharjah</option>
+            <option>Dubai</option>
+            <option>Al Ain</option>
+        </select>
+
+        <select>
+            <option>Color</option>
+            <option>Silver</option>
+            <option>Black</option>
+            <option>White</option>
+            <option>Other</option>
+        </select>
+
+        <select>
+            <option>Rating</option>
+            <option>4.8 above</option>
+            <option>4.5 above</option>
+            <option>3.5 above</option>
+            <option>2.5 above</option>
+        </select>
+    </div>
+
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="/Allien 15.PNG" alt="Car 1">
+            <div class="car-info">
+                <h3>Allien 15</h3>
+                <p>$80/day</p>
+                <div class="rating">★★★★★ 45 reviews</div>
+                <div class="features">
+                    <span>4 Seat</span>
+                    <span>AC</span>
+                    <span>Auto</span>
+                    <span>Petrol</span>
+                </div>
+            </div>
+            <a href="#" class="rent-btn">Rent Now</a>
+        </div>
+
+        <div class="car-card">
+            <img src="/Jazz.PNG" alt="Car 2">
+            <div class="car-info">
+                <h3>Jazz</h3>
+                <p>$80/day</p>
+                <div class="rating">★★★★★ 45 reviews</div>
+                <div class="features">
+                    <span>4 Seat</span>
+                    <span>AC</span>
+                    <span>Auto</span>
+                    <span>Petrol</span>
+                </div>
+            </div>
+            <a href="#" class="rent-btn">Rent Now</a>
+        </div>
+
+        <div class="car-card">
+            <img src="/land cruiser.PNG" alt="Car 3">
+            <div class="car-info">
+                <h3>Land Cruiser</h3>
+                <p>$80/day</p>
+                <div class="rating">★★★★★ 45 reviews</div>
+                <div class="features">
+                    <span>4 Seat</span>
+                    <span>AC</span>
+                    <span>Auto</span>
+                    <span>Petrol</span>
+                </div>
+            </div>
+            <a href="#" class="rent-btn">Rent Now</a>
+        </div>
+
+        <div class="car-card">
+            <img src="/BMW.PNG" alt="Car 4">
+            <div class="car-info">
+                <h3>BMW</h3>
+                <p>$80/day</p>
+                <div class="rating">★★★★★ 45 reviews</div>
+                <div class="features">
+                    <span>4 Seat</span>
+                    <span>AC</span>
+                    <span>Auto</span>
+                    <span>Petrol</span>
+                </div>
+            </div>
+            <a href="#" class="rent-btn">Rent Now</a>
+        </div>
+    </div>
+</section>
+
+  <div class="igm-bennR">
+      <img src="/bennR.PNG" alt="Car">
+  </div>
+  
+  <section class="rental-section">
+    <div class="rental-container">
+      <!-- Left Image -->
+      <div class="rental-image">
+        <img src="/luxury.png" alt="Car Image">
+      </div>
+  
+      <!-- Right Content -->
+      <div class="rental-content">
+        <h5>Explore Our First Class Services</h5>
+        <h2>Feel the best experience <span>rental</span> deals</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+        Assumenda alias ex asperiores omnis sed nobis?</p>
+  
+        <div class="features">
+          <div class="feature-box">
+            <i class="fa-solid fa-car"></i>
+            <div>
+              <h4>Variety of Brands</h4>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+            </div>
+          </div>
+  
+          <div class="feature-box">
+            <i class="fa-solid fa-car"></i>
+            <div>
+              <h4>Variety of Brands</h4>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+            </div>
+          </div>
+  
+          <div class="feature-box">
+            <i class="fa-solid fa-car"></i>
+            <div>
+              <h4>Variety of Brands</h4>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+            </div>
+          </div>
+  
+          <div class="feature-box">
+            <i class="fa-solid fa-car"></i>
+            <div>
+              <h4>Variety of Brands</h4>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Font Awesome for car icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <div class="igm-bennR">
+    <img src="/Gemini_Generated_Image_2orv4z2orv4z2orv.png" alt="Car">
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Column 1 -->
+    <div class="footer-column">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#">Car Rental</a></li>
+        <li><a href="#">Brands</a></li>
+        <li><a href="#">Yacht Rental</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-column">
+      <h3>Location in Dubai</h3>
+      <ul>
+        <li><a href="#">Al Barsha</a></li>
+        <li><a href="#">Al Barsha Heights</a></li>
+        <li><a href="#">Al Quoz</a></li>
+        <li><a href="#">Bur Dubai</a></li>
+        <li><a href="#">Business Day</a></li>
+        <li><a href="#">City Walk</a></li>
+        <li><a href="#">Deira</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-column">
+      <h3>Location in Dubai</h3>
+      <ul>
+        <li><a href="#">Dubai Downtown</a></li>
+        <li><a href="#">Dubai Hills</a></li>
+        <li><a href="#">Dubai Mall</a></li>
+        <li><a href="#">Bur Dubai</a></li>
+        <li><a href="#">Dubai Marina</a></li>
+        <li><a href="#">Dubai Media City</a></li>
+        <li><a href="#">International City</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-column">
+      <h3>Contact Us</h3>
+      <ul class="contact-info">
+        <li>📍 Warehouse 4, 5th Street, Al Quoz, Al Quoz 3, Dubai</li>
+        <li>📞 +971 4 448 5033</li>
+        <li>✉️ DHMGuestservice@emaar.ae</li>
+      </ul>
+
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="footer-bottom">
+    <p>© 2025 Car Renty Group &nbsp; <a href="#">Terms of Use</a> | <a href="#">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<!-- Font Awesome CDN for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  </body>
+</html>
